@@ -40,10 +40,10 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",
-    "@graphql-codegen/cli": "^7.4.1",
+    "@graphql-codegen/cli": "^7.4.6",
     "@graphql-codegen/typescript": "^6.1.0",
     "@graphql-codegen/typescript-operations": "^6.1.6",
-    "@graphql-codegen/typescript-vue-apollo": "^5.0.1",
+    "@graphql-codegen/typescript-vue-apollo": "^6.0.0",
     "@iconify-json/mdi": "^1.2.3",
     "@parcel/watcher": "^2.6.0",
     "@types/d3-scale": "^4.0.9",
